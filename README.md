@@ -42,7 +42,9 @@ npm run preview      # 预览构建产物
 
 ## 部署
 
-`vite.config.ts` 中 `base: './'` 配合 HashRouter，可将 `dist/` 直接部署到 GitHub Pages 或任意静态主机的子路径，无需服务端改写规则。
+`vite.config.ts` 中 `base: './'` 配合 HashRouter，可将 `npm run build` 产出的 `dist/` 直接部署到 GitHub Pages 或任意静态主机的子路径，无需服务端改写规则（HashRouter 走 `#` 路由，无需 SPA 的 `404.html` 重定向）。
+
+**GitHub Pages 自动部署**：仓库已含 `.github/workflows/deploy.yml`，推送到 `main` 即自动 `npm run build` 并部署。首次使用需在仓库 **Settings → Pages → Source** 选择 **GitHub Actions**。注意用于在线部署的是**多文件版**（`npm run build`，首屏小），而非单文件版。
 
 **离线单文件**：`npm run build:single` 把全部 JS/CSS 内联进单个 `dist/index.html`，可直接以 `file://` 双击打开、发送或离线分享，无需任何服务器（路由用 HashRouter，故 `file://` 下正常）。
 
