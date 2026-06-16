@@ -35,13 +35,16 @@ npm install
 npm run dev       # 开发服务器（默认 http://localhost:5173）
 npm run test      # 运行单测
 npm run typecheck # 仅类型检查
-npm run build     # 生产构建，输出 dist/
-npm run preview   # 预览构建产物
+npm run build        # 生产构建（多文件，首屏小），输出 dist/
+npm run build:single # 单文件构建：内联为单个 dist/index.html，可双击打开
+npm run preview      # 预览构建产物
 ```
 
 ## 部署
 
 `vite.config.ts` 中 `base: './'` 配合 HashRouter，可将 `dist/` 直接部署到 GitHub Pages 或任意静态主机的子路径，无需服务端改写规则。
+
+**离线单文件**：`npm run build:single` 把全部 JS/CSS 内联进单个 `dist/index.html`，可直接以 `file://` 双击打开、发送或离线分享，无需任何服务器（路由用 HashRouter，故 `file://` 下正常）。
 
 ## 公式与算法出处
 
