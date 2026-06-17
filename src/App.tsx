@@ -6,6 +6,9 @@ import Isentropic from './components/modules/Isentropic'
 import NormalShock from './components/modules/NormalShock'
 import ObliqueShock from './components/modules/ObliqueShock'
 import Riemann from './components/modules/Riemann'
+import Nozzle from './components/modules/Nozzle'
+import BoundaryLayer from './components/modules/BoundaryLayer'
+import FlowConditions from './components/modules/FlowConditions'
 
 export default function App() {
   return (
@@ -19,6 +22,9 @@ export default function App() {
           <Route path="normal-shock" element={<NormalShock />} />
           <Route path="oblique-shock" element={<ObliqueShock />} />
           <Route path="riemann" element={<Riemann />} />
+          <Route path="nozzle" element={<Nozzle />} />
+          <Route path="boundary-layer" element={<BoundaryLayer />} />
+          <Route path="flow-conditions" element={<FlowConditions />} />
           <Route path="*" element={<Navigate to="/atmosphere" replace />} />
         </Route>
       </Routes>

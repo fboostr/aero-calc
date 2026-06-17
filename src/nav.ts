@@ -12,4 +12,7 @@ export const NAV: NavItem[] = [
   { path: 'normal-shock', label: '正激波', desc: '法向激波关系' },
   { path: 'oblique-shock', label: '斜激波', desc: 'θ-β-M 关系' },
   { path: 'riemann', label: '一维黎曼', desc: 'Sod 激波管精确解' },
+  { path: 'nozzle', label: '喷管工况', desc: 'CD 喷管工况 / 管内激波' },
+  { path: 'boundary-layer', label: '边界层', desc: 'Blasius 平板层流 / 湍流' },
+  { path: 'flow-conditions', label: '无量纲数/空速', desc: 'Re / 动压 / M / 空速换算' },
 ]
